@@ -130,7 +130,7 @@ export default {
           <div class="bk-glow"></div>
           <div class="bk-top"><button class="bk-av" data-tab="profile">${esc(initials)}</button><div class="bk-search">${ic('search')}Rechercher</div></div>
           <div class="bk-accounts">
-            <div class="bk-acc"><small>${LOGO(18)} Compte courant · ${esc(cur === '€' ? 'EUR' : cur)}</small><div class="bk-bal" data-b="main"></div><span class="bk-pill">Comptes ${ic('down')}</span></div>
+            <div class="bk-acc"><small>Compte courant · ${esc(cur === '€' ? 'EUR' : cur)}</small><div class="bk-bal" data-b="main"></div><span class="bk-pill">Comptes ${ic('down')}</span></div>
             <div class="bk-acc"><small>${ic('piggy')} Épargne · Coffre</small><div class="bk-bal">${big(+cfg.savings || 0)}</div><span class="bk-pill">+2,50 % par an</span></div>
           </div>
           <div class="bk-dots"><i class="on"></i><i></i></div>
